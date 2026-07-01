@@ -47,7 +47,7 @@ Todo-List-App
 
 │── README.md
 
-│── screenshots/
+
 
 ---
 
@@ -61,12 +61,9 @@ Todo-List-App
 
 ---
 
-## Screenshots
 
-Add screenshots inside the screenshots folder.
-
----
 
 ## Author
 
-Your Name
+bhanusri reddy 
+
